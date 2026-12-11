@@ -2,6 +2,10 @@
 
 All notable changes to @zapiack/nestjs are listed here. Versions follow [semantic versioning](https://semver.org).
 
+## 0.2.3
+
+- Works with @zapiack/node 0.4.0, which adds embedded push templates.
+
 ## 0.2.2
 
 - Works with @zapiack/node 0.3.0, which adds push templates.
